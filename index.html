@@ -390,7 +390,7 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
     <div class="wrap">
       <div class="sec-head reveal">
         <span class="mono" data-i18n="work.kicker">Selected work</span>
-        <h2 id="work-h" data-i18n="work.h2">Nine things I built. Six you can open right now.</h2>
+        <h2 id="work-h" data-i18n="work.h2">Ten things I built. Six you can open right now.</h2>
         <p class="lede" data-i18n="work.lede">Each one started as a loose idea. Here is the goal, what I built, and where it stands today.</p>
       </div>
 
@@ -541,6 +541,24 @@ body.paused *,body.paused *::before,body.paused *::after{animation-play-state:pa
             <div class="chips"><span>Expo</span><span>React Native</span><span>TypeScript</span><span>Expo Speech</span></div>
           </div>
         </article>
+
+        <article class="case reveal">
+          <div class="devices pair">
+            <div class="shot phone"><img src="assets/work-skin.jpg" alt="Skin Analysis results: skin score 77, skin age 26, skin type Normal, and a score bar for each concern" data-i18n-alt="sk.alt" loading="lazy" width="600" height="985"></div>
+            <div class="shot phone mini"><img src="assets/work-skin-home.jpg" alt="Skin Analysis home screen: tips for a good selfie and a Start skin analysis button" data-i18n-alt="sk.altm" loading="lazy" width="600" height="985"></div>
+          </div>
+          <div>
+            <div class="case-tag"><span class="mono idx">10</span><span class="mono" data-i18n="sk.tag">Mobile app · AI skin analysis</span></div>
+            <h3>Skin Analysis</h3>
+            <p class="pitch" data-i18n="sk.pitch">One selfie, a full read of your skin.</p>
+            <dl>
+              <div><dt class="mono" data-i18n="l.goal">Goal</dt><dd data-i18n="sk.goal">Turn a single selfie into a clear skin report: a score, a skin age, a skin type and where to focus.</dd></div>
+              <div><dt class="mono" data-i18n="l.built">What I built</dt><dd data-i18n="sk.built">Expo and React Native in TypeScript, with a Supabase backend that sends the photo to the YouCam skin analysis API. The camera guides your face into an oval and checks the lighting before anything is uploaded.</dd></div>
+              <div><dt class="mono" data-i18n="l.result">Result</dt><dd data-i18n="sk.result">Twelve concerns scored from 0 to 100, weakest first, in English and Turkish. A mock provider runs the whole flow without spending API credits.</dd></div>
+            </dl>
+            <div class="chips"><span>Expo</span><span>React Native</span><span>TypeScript</span><span>Supabase</span><span>YouCam API</span></div>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -671,7 +689,7 @@ const TR = {
   'hero.cue': 'Kaydır',
   'cta.work': 'İşlere bak', 'cta.contact': 'Projeni anlat',
   'work.kicker': 'Seçili işler',
-  'work.h2': 'Yaptığım dokuz iş. Altısını şu an açabilirsin.',
+  'work.h2': 'Yaptığım on iş. Altısını şu an açabilirsin.',
   'yy.alt': 'YumYumAI ana sayfası: malzemelerinden tarif ya da yakındaki restoranları bul',
   'yy.tag': 'Mobil ve web uygulaması · Yapay zekâ',
   'yy.altm': 'YumYumAI mobil uygulama ana ekranı: Tarif Bul ve Restoran Bul',
@@ -705,6 +723,13 @@ const TR = {
   'wc.goal': 'İnsanların en sık karşılaştığı İngilizce kelimeleri öğretmek. Uygulama, en çok kullanılan 3.000 kelime seçilerek hayata geçirildi.',
   'wc.built': 'TypeScript ile Expo ve React Native. Kartı çevirince Türkçe anlamı ve okunuşu çıkıyor, biliyorsan sağa, bilmiyorsan sola kaydırıyorsun, her kelimeyi sesli dinleyebiliyorsun.',
   'wc.result': 'Destede 3.597 kart var. Bilmediğin kelimeler dört saat sonra geri geliyor, ilerleme telefonda saklanıyor.',
+  'sk.alt': 'Cilt Analizi sonuçları: cilt skoru 77, cilt yaşı 26, cilt tipi Normal ve her konu için bir skor çubuğu',
+  'sk.altm': 'Cilt Analizi ana ekranı: iyi bir selfie için ipuçları ve Cilt analizini başlat düğmesi',
+  'sk.tag': 'Mobil uygulama · Yapay zekâ ile cilt analizi',
+  'sk.pitch': 'Tek bir selfie, cildinin tam bir okuması.',
+  'sk.goal': 'Tek bir selfie\'yi anlaşılır bir cilt raporuna çevirmek: skor, cilt yaşı, cilt tipi ve nereye odaklanman gerektiği.',
+  'sk.built': 'TypeScript ile Expo ve React Native, fotoğrafı YouCam cilt analizi API\'sine gönderen bir Supabase backend\'i ile. Kamera yüzünü bir ovale yerleştirmeni sağlıyor ve fotoğraf yüklenmeden önce ışığı kontrol ediyor.',
+  'sk.result': 'On iki konu 0 ile 100 arasında puanlanıyor, en zayıfı en üstte, İngilizce ve Türkçe. Sahte bir sağlayıcı, API kredisi harcamadan tüm akışı çalıştırıyor.',
   'work.lede': 'Hepsi dağınık bir fikir olarak başladı. Hedef neydi, ne yaptım, bugün nerede duruyor, hepsi burada.',
   'l.goal': 'Hedef', 'l.built': 'Ne yaptım', 'l.result': 'Sonuç',
   'pp.alt': 'iPhone\'da Paperpin ana ekranı: ızgara ya da serbest kolaj başlat',
